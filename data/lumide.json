@@ -120,6 +120,12 @@
     "sha256": "0a503fd141951cfd389be0387b84f48d1fa3e1d19d70e46adc0aa537c7d50418"
   },
   {
+    "version": "0.26.0",
+    "system": "x86_64-linux",
+    "url": "https://github.com/SoFluffyOS/lumide/releases/download/0.26.0/Lumide-Linux-0.26.0-x86_64.tar.gz",
+    "sha256": "25b6cc4fc54f9ad37573c4df03023f400a9b377801e50504f572a02689168b50"
+  },
+  {
     "version": "0.3.0",
     "system": "x86_64-linux",
     "url": "https://github.com/SoFluffyOS/lumide/releases/download/0.3.0/Lumide-Linux-0.3.0_1-x86_64.tar.gz",
