@@ -172,5 +172,11 @@
     "system": "x86_64-linux",
     "url": "https://github.com/SoFluffyOS/lumide/releases/download/0.9.0/Lumide-Linux-0.9.0_1-x86_64.tar.gz",
     "sha256": "5ced34ab00c9df195e5e4868e91b9061d28142ae0dc034be5652ba0ceb6a7a92"
+  },
+  {
+    "version": "1.0.0",
+    "system": "x86_64-linux",
+    "url": "https://github.com/SoFluffyOS/lumide/releases/download/1.0.0/Lumide-Linux-1.0.0-x86_64.tar.gz",
+    "sha256": "d3b5846b8523f1bdf45f74dab25d15485d8fc5de8b869bfa1f3a26c820848ef6"
   }
 ]
